@@ -1,12 +1,17 @@
-
 fastapi
 uvicorn[standard]
+
+# Data processing and machine learning
 pandas
 numpy
 scikit-learn
 xgboost
+
+# Database integration
 sqlalchemy
-psycopg2-binary
+pymysql
+pymongo
+
+# Validation and configuration
 pydantic
 python-dotenv
-
