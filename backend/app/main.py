@@ -1,6 +1,6 @@
 
 from fastapi import FastAPI
-
+from app.db_status import get_database_config_status
 # Create FastAPI application
 app = FastAPI(
     title="FLEETMIND AI",
@@ -24,3 +24,6 @@ def health_check():
         "status": "healthy",
         "application": "FLEETMIND AI"
     }
+@app.get("/database-status")
+def database_status():
+    return get_database_config_status()
